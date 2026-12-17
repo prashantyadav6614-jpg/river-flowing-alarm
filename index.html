@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a2b">
+<meta name="description" content="River Flowing Alarm — a low-cost river water-level warning science project.">
+<title>River Flowing Alarm | Science Project</title>
+<style>
+:root{color-scheme:dark;--bg:#071a2b;--panel:#102b40;--cyan:#49d7e8;--muted:#b7c8d6}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(145deg,#061321,#0b2940 60%,#071a2b);color:#f4f8fb;line-height:1.65}
+header{padding:64px 22px 42px;text-align:center;background:radial-gradient(ellipse at top,#164b68 0,transparent 65%)}
+.tag{display:inline-block;border:1px solid #49d7e877;color:var(--cyan);padding:5px 13px;border-radius:99px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,7vw,4.4rem);line-height:1.05;margin:20px auto 14px;max-width:900px}
+header p{max-width:720px;margin:auto;color:var(--muted);font-size:1.08rem}
+main{max-width:1000px;margin:auto;padding:0 20px 70px}.panel{background:#102b40dd;border:1px solid #ffffff18;border-radius:22px;padding:clamp(20px,4vw,34px);margin:20px 0;box-shadow:0 18px 50px #0003}
+h2{margin:0 0 14px;color:var(--cyan);font-size:1.45rem}.video-wrap{background:#02080d;border-radius:15px;overflow:hidden;border:1px solid #ffffff20}
+video{display:block;width:100%;max-height:560px;background:#000}.hint{font-size:.9rem;color:var(--muted);margin:12px 2px 0}
+ul{padding-left:22px;margin-bottom:0}li{margin:8px 0;color:#e4edf3}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.item{background:#071d2d;border:1px solid #ffffff15;padding:16px;border-radius:14px}.item strong{display:block;color:#fff;margin-bottom:5px}.item span{color:var(--muted);font-size:.95rem}
+footer{text-align:center;color:#8fa7b8;padding:28px 16px;border-top:1px solid #ffffff16;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><span class="tag">Science Project • Working Model</span><h1>River Flowing Alarm</h1><p>A low-cost electronic warning model designed to alert nearby communities when river water rises to a preset danger level.</p></header>
+<main>
+<section class="panel"><h2>Project Video</h2><div class="video-wrap"><video controls playsinline preload="metadata"><source src="assets/river-flowing-alarm.mp4" type="video/mp4">Your browser does not support HTML video.</video></div><p class="hint">Tap the play button to watch the project demonstration.</p></section>
+<section class="panel"><h2>Introduction</h2><p>The River Flowing Alarm is a low-cost electronic safety model. It is designed to alert nearby communities when river water rises toward a danger mark. When water reaches the sensor probes, the circuit triggers an audible alarm to warn people about possible flooding.</p></section>
+<section class="panel"><h2>Materials Required</h2><div class="grid">
+<div class="item"><strong>Resistor</strong><span>Provides current-limiting protection in the circuit.</span></div>
+<div class="item"><strong>Battery</strong><span>Supplies low-voltage DC power, such as a 9V battery.</span></div>
+<div class="item"><strong>Buzzer</strong><span>Produces the audible warning signal.</span></div>
+<div class="item"><strong>Connecting Wires</strong><span>Connect the battery, probes and alarm circuit.</span></div>
+<div class="item"><strong>Water Sensor / Metal Probes</strong><span>Detect when the water reaches the preset level.</span></div>
+</div></section>
+<section class="panel"><h2>Working Principle</h2><ol>
+<li>River water contains dissolved minerals, so it can conduct a small electric current.</li>
+<li>As the water level rises, it reaches and bridges the two metal sensor probes.</li>
+<li>This completes the circuit and allows current to flow from the battery through the buzzer circuit.</li>
+<li>The buzzer sounds and alerts people nearby. It stops when the water level falls below the probes and the circuit opens.</li>
+</ol></section>
+<section class="panel"><h2>Applications</h2><ul>
+<li>Detects rising water at a preset riverbank threshold.</li>
+<li>Can provide an early local warning during heavy rain or river overflow.</li>
+<li>Can support flood awareness in riverside villages and farmland.</li>
+<li>Demonstrates sensor-based safety engineering in classrooms and science exhibitions.</li>
+</ul></section>
+<section class="panel"><h2>Conclusion</h2><p>This prototype combines conductivity-based water sensing, a power source and an audible alarm to demonstrate a simple flood-warning concept. For real-world deployment, it would need weatherproofing, corrosion-resistant probes, reliable power backup and multi-level monitoring. It is an educational prototype, not a certified flood-warning system.</p></section>
+</main>
+<footer>River Flowing Alarm • Educational Science Project</footer>
+</body></html>
